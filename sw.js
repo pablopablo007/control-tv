@@ -1,5 +1,5 @@
 // Guarda la interfaz para que abra al instante; las órdenes siempre van por la red.
-const CACHE = 'control-tv-v1';
+const CACHE = 'control-tv-v2';
 const ARCHIVOS = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icono-192.png', 'icono-180.png'];
 
 self.addEventListener('install', (e) => {
